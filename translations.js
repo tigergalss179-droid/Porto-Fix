@@ -213,9 +213,17 @@ window.translations = {
                 title: "Curriculum Vitae",
                 subtitle: "Profil profesional dan pengalaman saya"
             },
+            personal: {
+                name: "Muhammad Galih Seto",
+                tagline: "Pelajar SIJA | Fokus pada Networking & Infrastruktur IT"
+            },
             profile: {
                 title: "Profil",
                 desc: "Siswa SMK jurusan Teknik Komputer dan Jaringan Telekomunikasi (SIJA) yang memiliki minat kuat di bidang Cyber Security dan Networking. Aktif mengembangkan kompetensi teknis sebagai persiapan karir profesional di industri IT."
+            },
+            about: {
+                title: "Tentang Saya",
+                description: "Pelajar SMK jurusan SIJA dengan fokus pada bidang jaringan komputer dan infrastruktur IT. Memiliki ketertarikan dalam konfigurasi jaringan, simulasi routing menggunakan Cisco Packet Tracer, serta pengembangan kemampuan teknis melalui praktik langsung dan pembelajaran mandiri."
             },
             contact: {
                 title: "Kontak"
@@ -239,9 +247,11 @@ window.translations = {
             },
             education: {
                 title: "Pendidikan",
-                smk: "SMK N 7 Semarang",
-                major: "Teknik Komputer dan Jaringan Telekomunikasi (SIJA)",
-                year: "2022 - Sekarang"
+                smk: "SMK Negeri 7 Semarang",
+                smk_period: "2024 - Sekarang",
+                smk_major: "SIJA (Sistem Informatika, Jaringan & Aplikasi)",
+                smp: "SMP Negeri 21 Semarang",
+                smp_period: "2021 - 2024"
             },
             language: {
                 title: "Bahasa",
@@ -249,7 +259,35 @@ window.translations = {
                 indonesian_level: "Native",
                 english: "Bahasa Inggris",
                 english_level: "Menengah"
+            },
+            download: "Unduh CV (PDF)"
+        },
+        
+        // Modal Content
+        modal: {
+            education: {
+                title: "Riwayat Pendidikan",
+                school: "SMK N 7 Semarang",
+                major: "Jurusan SIJA (Sistem Informatika, Jaringan & Aplikasi)",
+                description: "Sekolah menengah kejuruan dengan fokus pada teknologi informasi, jaringan komputer, dan pengembangan aplikasi."
+            },
+            focus: {
+                title: "Fokus Keahlian",
+                main: "Cyber Security & Networking",
+                subtitle: "Keamanan Jaringan & Infrastruktur",
+                description: "Saya fokus pada bidang keamanan jaringan dan pengelolaan infrastruktur IT."
+            },
+            goals: {
+                title: "Cita-cita",
+                main: "Bekerja di Luar Negeri & Traveling Dunia",
+                description: "Saya bermimpi untuk bekerja di perusahaan teknologi internasional dan menjelajahi berbagai negara di dunia."
             }
+        },
+        
+        // Footer
+        footer: {
+            copyright: "Made with ❤️ by Muhammad Galih Seto © 2026",
+            subtitle: "Thanks for visiting! Feel free to reach out 🚀"
         }
     },
     
@@ -466,9 +504,17 @@ window.translations = {
                 title: "Curriculum Vitae",
                 subtitle: "Professional profile and competencies"
             },
+            personal: {
+                name: "Muhammad Galih Seto",
+                tagline: "SIJA Student | Focus on Networking & IT Infrastructure"
+            },
             profile: {
                 title: "Profile",
                 desc: "Vocational high school student majoring in Network Computer and Telecommunication Engineering (SIJA) with a strong interest in Cyber Security and Networking. Actively developing technical competencies to prepare for a professional career in the IT industry."
+            },
+            about: {
+                title: "About Me",
+                description: "Vocational high school student majoring in SIJA with a focus on computer networking and IT infrastructure. Interested in network configuration, routing simulation using Cisco Packet Tracer, and technical skill development through hands-on practice and self-directed learning."
             },
             contact: {
                 title: "Contact Information"
@@ -492,9 +538,11 @@ window.translations = {
             },
             education: {
                 title: "Education",
-                smk: "SMK N 7 Semarang",
-                major: "Network Computer and Telecommunication Engineering (SIJA)",
-                year: "2022 - Present"
+                smk: "SMK Negeri 7 Semarang",
+                smk_period: "2024 - Present",
+                smk_major: "SIJA (Information Systems, Networking & Applications)",
+                smp: "SMP Negeri 21 Semarang",
+                smp_period: "2021 - 2024"
             },
             language: {
                 title: "Languages",
@@ -502,7 +550,35 @@ window.translations = {
                 indonesian_level: "Native",
                 english: "English",
                 english_level: "Intermediate"
+            },
+            download: "Download CV (PDF)"
+        },
+        
+        // Modal Content
+        modal: {
+            education: {
+                title: "Educational Background",
+                school: "SMK N 7 Semarang",
+                major: "SIJA Major (Information Systems, Networking & Applications)",
+                description: "Vocational high school focused on information technology, computer networking, and application development."
+            },
+            focus: {
+                title: "Focus Area",
+                main: "Cyber Security & Networking",
+                subtitle: "Network Security & Infrastructure",
+                description: "I focus on network security and IT infrastructure management."
+            },
+            goals: {
+                title: "Aspirations",
+                main: "Work Abroad & Travel the World",
+                description: "I dream of working at an international technology company and exploring various countries around the world."
             }
+        },
+        
+        // Footer
+        footer: {
+            copyright: "Made with ❤️ by Muhammad Galih Seto © 2026",
+            subtitle: "Thanks for visiting! Feel free to reach out 🚀"
         }
     }
 };

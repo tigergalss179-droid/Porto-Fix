@@ -103,7 +103,7 @@ window.toggleDarkTheme = function() {
     console.log('Theme toggled:', isDarkMode ? 'dark' : 'light');
 };
 
-// ===== LANGUAGE SWITCHER FUNCTION (GLOBAL SCOPE) =====
+// ===== LANGUAGE SWITCHER FUNCTION (GLOBAL SCOPE - ENHANCED) =====
 window.changeLanguage = function(lang) {
     if (!lang || (lang !== 'id' && lang !== 'en')) {
         console.error('Invalid language:', lang);
@@ -120,12 +120,65 @@ window.changeLanguage = function(lang) {
         const translation = getNestedTranslation(translations[lang], key);
         
         if (translation) {
-            // Check if element has innerHTML with HTML tags
-            if (element.querySelector('*')) {
-                element.innerHTML = translation;
+            // ENHANCED TRANSLATION: Intelligently preserve icons and structure
+            
+            // Save all icon elements
+            const icons = Array.from(element.querySelectorAll('i[class*="fa"]'));
+            const savedIcons = icons.map(icon => ({
+                element: icon,
+                html: icon.outerHTML,
+                parent: icon.parentElement
+            }));
+            
+            // Check if element has a <span> specifically for text (common pattern)
+            const textSpan = element.querySelector('span:not([class*="icon"]):not([class*="fa"])');
+            
+            if (textSpan && icons.length > 0) {
+                // Pattern 1: <h2><i class="fas fa-icon"></i> <span>Text</span></h2>
+                textSpan.textContent = translation;
+            } else if (icons.length > 0) {
+                // Pattern 2: <element><i class="fas fa-icon"></i> Text</element>
+                // Clear text content while preserving structure
+                const childNodes = Array.from(element.childNodes);
+                childNodes.forEach(node => {
+                    if (node.nodeType === Node.TEXT_NODE) {
+                        node.textContent = '';
+                    }
+                });
+                
+                // Add translation text
+                const textNode = document.createTextNode(' ' + translation);
+                
+                // Re-insert icons at proper position
+                element.innerHTML = '';
+                savedIcons.forEach(iconData => {
+                    element.insertAdjacentHTML('afterbegin', iconData.html);
+                });
+                element.appendChild(textNode);
+                
+            } else if (element.querySelector('*:not(span)')) {
+                // Has other complex HTML children (like buttons, links, etc.)
+                // Only update if it's safe
+                const hasOnlySpans = Array.from(element.children).every(child => 
+                    child.tagName === 'SPAN' || child.tagName === 'I'
+                );
+                
+                if (hasOnlySpans) {
+                    element.childNodes.forEach(node => {
+                        if (node.nodeType === Node.TEXT_NODE) {
+                            node.textContent = translation;
+                        }
+                    });
+                } else {
+                    // Complex structure, be careful
+                    element.textContent = translation;
+                }
             } else {
+                // Plain text element - safe to replace
                 element.textContent = translation;
             }
+        } else {
+            console.warn('Translation missing for key:', key, 'in language:', lang);
         }
     });
     
@@ -134,7 +187,7 @@ window.changeLanguage = function(lang) {
         btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
     });
     
-    console.log('Language changed to:', lang);
+    console.log('✅ Language changed to:', lang, '| Total elements translated:', elements.length);
 };
 
 // ===== INFO MODAL FUNCTIONS (GLOBAL SCOPE) =====
