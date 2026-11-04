@@ -86,7 +86,10 @@ function getNestedTranslation(obj, path) {
 // ===== THEME TOGGLE FUNCTION (GLOBAL SCOPE) =====
 window.toggleDarkTheme = function() {
     isDarkMode = !isDarkMode;
+    
+    // Toggle both classes for consistency
     document.body.classList.toggle('dark-mode', isDarkMode);
+    document.body.classList.toggle('dark-theme', isDarkMode);
     
     // Update icon
     const themeIcon = document.querySelector('#themeToggleNav i');
@@ -716,9 +719,10 @@ window.resetGame = function() {
 document.addEventListener('DOMContentLoaded', function() {
     console.log('Script loaded successfully!');
     
-    // Apply saved theme
+    // Apply saved theme on load
     if (isDarkMode) {
         document.body.classList.add('dark-mode');
+        document.body.classList.add('dark-theme');
         const themeIcon = document.querySelector('#themeToggleNav i');
         if (themeIcon) themeIcon.className = 'fas fa-sun';
     }
@@ -726,10 +730,16 @@ document.addEventListener('DOMContentLoaded', function() {
     // Apply saved language
     changeLanguage(currentLanguage);
     
-    // Theme toggle button event listener
+    // Theme toggle button event listener (Safe binding)
     const themeToggleBtn = document.getElementById('themeToggleNav');
     if (themeToggleBtn) {
-        themeToggleBtn.addEventListener('click', toggleDarkTheme);
+        themeToggleBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            toggleDarkTheme();
+        });
+        console.log('✅ Theme toggle button bound successfully');
+    } else {
+        console.warn('⚠️ Theme toggle button not found');
     }
     
     // Language buttons event listeners

@@ -5521,7 +5521,7 @@ body.dark-theme .lang-btn.active {
     line-height: 1.4;
 }
 
-/* Portfolio grid for single-page - 4 PROJECTS LAYOUT */
+/* Portfolio grid for single-page - 3 PROJECTS LAYOUT */
 .portfolio-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -5529,7 +5529,14 @@ body.dark-theme .lang-btn.active {
     margin-top: 40px;
 }
 
-/* All 4 cards equal width and height - Perfect 2x2 grid */
+/* Third card spans full width and centered */
+.portfolio-card:nth-child(3) {
+    grid-column: 1 / -1;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* All cards equal proportions */
 .portfolio-card {
     background: white;
     border-radius: 20px;

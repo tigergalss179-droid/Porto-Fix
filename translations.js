@@ -8,6 +8,7 @@ window.translations = {
             about: "About Me",
             skills: "Skills",
             portfolio: "Portfolio",
+            gallery: "Gallery",
             cv: "CV"
         },
         
@@ -28,11 +29,13 @@ window.translations = {
                 },
                 focus: {
                     title: "Fokus",
-                    text: "Cyber Security"
+                    text: "Cyber Security",
+                    sub: "& Networking"
                 },
                 goals: {
-                    title: "Tujuan",
-                    text: "Network Engineer"
+                    title: "Cita-cita",
+                    text: "Bekerja di Luar Negeri",
+                    sub: "& Traveling Dunia"
                 },
                 hint: "Click untuk detail"
             }
@@ -42,7 +45,60 @@ window.translations = {
         about: {
             header: {
                 title: "Tentang Saya",
-                subtitle: "Mengenal lebih dekat tentang saya"
+                subtitle: "Mengenal lebih dekat Muhammad Galih Seto"
+            },
+            family: {
+                title: "Riwayat Keluarga",
+                child: "Anak ke 2 dari 3 bersaudara",
+                father: "Ayah:",
+                father_job: "Swasta (sekarang Driver Ojol)",
+                mother: "Ibu:",
+                mother_job: "Perawat di RS St. Elisabeth Semarang"
+            },
+            education: {
+                title: "Riwayat Pendidikan",
+                paud: "PAUD Hidayattullah Tuksongo",
+                sd: "SD N 3 Tuksongo",
+                smp: "SMP N 21 Semarang",
+                smk: "SMK N 7 Semarang",
+                smk_major: "Jurusan SIJA (Sekarang)"
+            },
+            hobby: {
+                title: "Hobi",
+                football: "Bermain Bola",
+                workout: "Workout",
+                music: "Mendengar Musik",
+                cycling: "Bersepeda",
+                gaming: "Bermain Game"
+            },
+            interest: {
+                title: "Minat",
+                cyber: "Menguasai keamanan cyber networking",
+                network: "Mengatur/konfigurasi networking",
+                coding: "Paham beberapa bahasa coding (Python)"
+            },
+            dream: {
+                title: "Cita-cita",
+                work: "Bekerja dan Tinggal di luar negeri",
+                travel: "Traveling ke berbagai belahan dunia"
+            },
+            strength: {
+                title: "Kelebihan Diri",
+                creative: "Berpikir Kreatif",
+                creative_desc: "Mampu menemukan solusi inovatif terhadap masalah",
+                teamwork: "Kerjasama Tim",
+                teamwork_desc: "Bekerja efektif dalam lingkungan tim",
+                adaptable: "Mudah Beradaptasi",
+                adaptable_desc: "Cepat belajar dan mampu menyesuaikan diri dengan situasi baru",
+                communication: "Komunikasi",
+                communication_desc: "Mampu menyampaikan ide dengan jelas dan efektif"
+            },
+            weakness: {
+                title: "Kelemahan Diri",
+                overthinking: "Overthinking",
+                overthinking_desc: "Terlalu banyak menganalisa situasi",
+                confidence: "Kepercayaan Diri",
+                confidence_desc: "Masih mengembangkan kepercayaan diri dalam berbagai situasi"
             }
         },
         
@@ -54,7 +110,28 @@ window.translations = {
             },
             technical: {
                 networking: "Networking",
-                networking_desc: "Memahami dasar jaringan komputer, IP addressing, routing dasar, dan troubleshooting jaringan sederhana."
+                networking_desc: "Memahami dasar jaringan komputer, IP addressing, routing dasar, dan troubleshooting jaringan sederhana.",
+                python: "Python",
+                python_desc: "Pemrograman dasar menggunakan bahasa Python",
+                html_css: "HTML & CSS",
+                html_css_desc: "Pemahaman dasar web markup dan styling",
+                javascript: "JavaScript",
+                javascript_desc: "Pengetahuan dasar pemrograman JavaScript",
+                cisco: "Cisco Packet Tracer",
+                cisco_desc: "Simulasi dan konfigurasi jaringan menggunakan Cisco Packet Tracer",
+                security: "Cyber Security",
+                security_desc: "Memahami prinsip dasar keamanan jaringan dan best practices"
+            },
+            soft: {
+                title: "Soft Skills",
+                teamwork: "Kerjasama Tim",
+                teamwork_desc: "Kolaborasi efektif dan koordinasi dalam lingkungan tim",
+                communication: "Komunikasi",
+                communication_desc: "Komunikasi yang jelas dan profesional dalam berbagai konteks",
+                problem_solving: "Problem Solving",
+                problem_solving_desc: "Pendekatan analitis dalam mengidentifikasi dan menyelesaikan masalah teknis",
+                time_management: "Time Management",
+                time_management_desc: "Prioritas tugas yang efisien dan manajemen deadline"
             },
             info: {
                 learning_title: "Terus Belajar",
@@ -77,28 +154,22 @@ window.translations = {
                 networking: "Networking"
             },
             project: {
-                mug: {
-                    title: "Desain Mug",
-                    desc: "Tugas jurusan ketika membuat desain untuk Mug. Proyek ini menunjukkan kemampuan saya dalam desain grafis dan kreativitas visual.",
-                    cta: "Klik untuk Lihat Galeri",
-                    button: "Lihat Galeri (2 Foto)"
-                },
                 website: {
                     title: "Website Kelompok",
                     desc: "Tugas jurusan membuat website secara berkelompok, temanya journal game dan reviewnya. Website ini menampilkan berbagai review dan informasi tentang game.",
                     cta: "Lihat Detail",
                     button: "Lihat Website"
                 },
-                shop: {
-                    title: "Online Shop",
-                    desc: "Toko online pribadi yang menjual berbagai produk menarik. Platform ini menunjukkan kemampuan saya dalam mengelola bisnis online dan memberikan layanan kepada pelanggan.",
-                    cta: "Kunjungi Toko",
-                    button: "Kunjungi Toko"
-                },
                 cisco: {
-                    title: "Pembelajaran Cisco",
+                    title: "Cisco Learning",
                     desc: "Kumpulan berkas praktikum, latihan simulasi topologi jaringan, serta tugas konfigurasi Cisco Packet Tracer. Dokumentasi lengkap pembelajaran networking dan routing dasar.",
                     cta: "Lihat Berkas",
+                    button: "Buka Google Drive"
+                },
+                networking: {
+                    title: "Networking Learning",
+                    desc: "Kumpulan dokumen praktikum, simulasi topologi jaringan, serta catatan pembelajaran konfigurasi dan troubleshooting infrastruktur jaringan.",
+                    cta: "Lihat Dokumen",
                     button: "Buka Google Drive"
                 }
             },
@@ -110,7 +181,9 @@ window.translations = {
                 online_business: "Online Business",
                 customer_service: "Customer Service",
                 networking: "Networking",
-                routing: "Routing"
+                routing: "Routing",
+                infrastructure: "Infrastructure",
+                troubleshooting: "Troubleshooting"
             }
         },
         
@@ -140,20 +213,42 @@ window.translations = {
                 title: "Curriculum Vitae",
                 subtitle: "Profil profesional dan pengalaman saya"
             },
+            profile: {
+                title: "Profil",
+                desc: "Siswa SMK jurusan Teknik Komputer dan Jaringan Telekomunikasi (SIJA) yang memiliki minat kuat di bidang Cyber Security dan Networking. Aktif mengembangkan kompetensi teknis sebagai persiapan karir profesional di industri IT."
+            },
             contact: {
                 title: "Kontak"
             },
             skills: {
+                title: "Keahlian Teknis",
                 networking_title: "Networking",
                 networking1: "Cisco Packet Tracer",
                 networking2: "Routing Dasar",
                 networking3: "Troubleshooting Jaringan",
                 networking4: "Konfigurasi Dasar Jaringan",
-                web_title: "Web Dasar",
-                web3: "JavaScript Dasar"
+                web_title: "Web Development",
+                web1: "HTML",
+                web2: "CSS",
+                web3: "JavaScript Dasar",
+                programming_title: "Programming",
+                programming1: "Python (Dasar)"
             },
             tools: {
                 title: "Tools"
+            },
+            education: {
+                title: "Pendidikan",
+                smk: "SMK N 7 Semarang",
+                major: "Teknik Komputer dan Jaringan Telekomunikasi (SIJA)",
+                year: "2022 - Sekarang"
+            },
+            language: {
+                title: "Bahasa",
+                indonesian: "Bahasa Indonesia",
+                indonesian_level: "Native",
+                english: "Bahasa Inggris",
+                english_level: "Menengah"
             }
         }
     },
@@ -166,6 +261,7 @@ window.translations = {
             about: "About Me",
             skills: "Skills",
             portfolio: "Portfolio",
+            gallery: "Gallery",
             cv: "CV"
         },
         
@@ -186,11 +282,13 @@ window.translations = {
                 },
                 focus: {
                     title: "Focus",
-                    text: "Cyber Security"
+                    text: "Cyber Security",
+                    sub: "& Networking"
                 },
                 goals: {
                     title: "Goals",
-                    text: "Network Engineer"
+                    text: "Work Abroad",
+                    sub: "& World Traveling"
                 },
                 hint: "Click for details"
             }
@@ -200,7 +298,60 @@ window.translations = {
         about: {
             header: {
                 title: "About Me",
-                subtitle: "Get to know more about me"
+                subtitle: "Get to know Muhammad Galih Seto better"
+            },
+            family: {
+                title: "Family Background",
+                child: "Second child of three siblings",
+                father: "Father:",
+                father_job: "Private sector (currently Online Driver)",
+                mother: "Mother:",
+                mother_job: "Nurse at St. Elisabeth Hospital Semarang"
+            },
+            education: {
+                title: "Educational Background",
+                paud: "PAUD Hidayattullah Tuksongo",
+                sd: "Elementary School N 3 Tuksongo",
+                smp: "Junior High School N 21 Semarang",
+                smk: "SMK N 7 Semarang",
+                smk_major: "SIJA Major (Current)"
+            },
+            hobby: {
+                title: "Hobbies",
+                football: "Playing Football",
+                workout: "Workout",
+                music: "Listening to Music",
+                cycling: "Cycling",
+                gaming: "Playing Games"
+            },
+            interest: {
+                title: "Interests",
+                cyber: "Mastering cyber networking security",
+                network: "Network configuration and management",
+                coding: "Understanding programming languages (Python)"
+            },
+            dream: {
+                title: "Aspirations",
+                work: "Work and live abroad",
+                travel: "Travel to various parts of the world"
+            },
+            strength: {
+                title: "Personal Strengths",
+                creative: "Creative Thinking",
+                creative_desc: "Able to find innovative solutions to problems",
+                teamwork: "Teamwork",
+                teamwork_desc: "Work effectively in team environments",
+                adaptable: "Adaptability",
+                adaptable_desc: "Quick learner and able to adapt to new situations",
+                communication: "Communication",
+                communication_desc: "Able to convey ideas clearly and effectively"
+            },
+            weakness: {
+                title: "Areas for Improvement",
+                overthinking: "Overthinking",
+                overthinking_desc: "Tendency to overanalyze situations",
+                confidence: "Confidence Building",
+                confidence_desc: "Working on building self-confidence in various situations"
             }
         },
         
@@ -208,17 +359,38 @@ window.translations = {
         skills: {
             header: {
                 title: "My Skills",
-                subtitle: "Technical and soft skills that I master"
+                subtitle: "Technical and soft skills that I have developed"
             },
             technical: {
                 networking: "Networking",
-                networking_desc: "Understanding computer network basics, IP addressing, basic routing, and simple network troubleshooting."
+                networking_desc: "Understanding fundamental concepts of computer networks, IP addressing, basic routing protocols, and systematic network troubleshooting methodologies.",
+                python: "Python",
+                python_desc: "Basic programming proficiency in Python language",
+                html_css: "HTML & CSS",
+                html_css_desc: "Fundamental understanding of web markup and styling",
+                javascript: "JavaScript",
+                javascript_desc: "Basic knowledge of JavaScript programming",
+                cisco: "Cisco Packet Tracer",
+                cisco_desc: "Network simulation and configuration using Cisco Packet Tracer",
+                security: "Cyber Security",
+                security_desc: "Understanding fundamental principles of network security and best practices"
+            },
+            soft: {
+                title: "Soft Skills",
+                teamwork: "Teamwork",
+                teamwork_desc: "Effective collaboration and coordination within team environments",
+                communication: "Communication",
+                communication_desc: "Clear and professional communication in various contexts",
+                problem_solving: "Problem Solving",
+                problem_solving_desc: "Analytical approach to identifying and resolving technical challenges",
+                time_management: "Time Management",
+                time_management_desc: "Efficient task prioritization and deadline management"
             },
             info: {
                 learning_title: "Continuous Learning",
-                learning_desc: "I always strive to improve my skills through practice and continuous learning",
+                learning_desc: "I am committed to continuously enhancing my competencies through consistent practice and ongoing professional development",
                 focus_title: "Development Focus",
-                focus_desc: "Currently focusing on developing expertise in Cyber Security and Networking"
+                focus_desc: "Currently specializing in developing expertise in Cyber Security and Network Engineering"
             }
         },
         
@@ -226,7 +398,7 @@ window.translations = {
         portfolio: {
             header: {
                 title: "My Portfolio",
-                subtitle: "Works and projects that I have completed"
+                subtitle: "Projects and works that I have completed"
             },
             category: {
                 design: "Design",
@@ -235,28 +407,22 @@ window.translations = {
                 networking: "Networking"
             },
             project: {
-                mug: {
-                    title: "Mug Design",
-                    desc: "A school assignment for creating a mug design. This project showcases my graphic design skills and visual creativity.",
-                    cta: "Click to View Gallery",
-                    button: "View Gallery (2 Photos)"
-                },
                 website: {
                     title: "Group Website",
-                    desc: "A school group assignment to create a website about game journals and reviews. This website displays various game reviews and information.",
+                    desc: "An academic group project to develop a website focusing on game journals and reviews. This website features comprehensive game reviews and related information.",
                     cta: "View Details",
-                    button: "View Website"
-                },
-                shop: {
-                    title: "Online Shop",
-                    desc: "A personal online store selling various interesting products. This platform demonstrates my ability to manage online business and provide customer service.",
-                    cta: "Visit Store",
-                    button: "Visit Store"
+                    button: "Visit Website"
                 },
                 cisco: {
                     title: "Cisco Learning",
-                    desc: "Collection of practicum files, network topology simulation exercises, and Cisco Packet Tracer configuration assignments. Complete documentation of networking and basic routing learning.",
+                    desc: "A comprehensive collection of laboratory practicum files, network topology simulation exercises, and Cisco Packet Tracer configuration assignments. Complete documentation of fundamental networking and routing concepts.",
                     cta: "View Files",
+                    button: "Open Google Drive"
+                },
+                networking: {
+                    title: "Networking Learning",
+                    desc: "A curated collection of practicum documents, network topology simulations, and comprehensive study notes covering network infrastructure configuration and troubleshooting methodologies.",
+                    cta: "View Documents",
                     button: "Open Google Drive"
                 }
             },
@@ -268,7 +434,9 @@ window.translations = {
                 online_business: "Online Business",
                 customer_service: "Customer Service",
                 networking: "Networking",
-                routing: "Routing"
+                routing: "Routing",
+                infrastructure: "Infrastructure",
+                troubleshooting: "Troubleshooting"
             }
         },
         
@@ -296,22 +464,44 @@ window.translations = {
         cv: {
             header: {
                 title: "Curriculum Vitae",
-                subtitle: "My professional profile and experience"
+                subtitle: "Professional profile and competencies"
+            },
+            profile: {
+                title: "Profile",
+                desc: "Vocational high school student majoring in Network Computer and Telecommunication Engineering (SIJA) with a strong interest in Cyber Security and Networking. Actively developing technical competencies to prepare for a professional career in the IT industry."
             },
             contact: {
-                title: "Contact"
+                title: "Contact Information"
             },
             skills: {
+                title: "Technical Skills",
                 networking_title: "Networking",
                 networking1: "Cisco Packet Tracer",
-                networking2: "Basic Routing",
+                networking2: "Basic Routing Protocols",
                 networking3: "Network Troubleshooting",
-                networking4: "Basic Network Configuration",
-                web_title: "Basic Web",
-                web3: "Basic JavaScript"
+                networking4: "Fundamental Network Configuration",
+                web_title: "Web Development",
+                web1: "HTML",
+                web2: "CSS",
+                web3: "Basic JavaScript",
+                programming_title: "Programming",
+                programming1: "Python (Basic)"
             },
             tools: {
-                title: "Tools"
+                title: "Tools & Software"
+            },
+            education: {
+                title: "Education",
+                smk: "SMK N 7 Semarang",
+                major: "Network Computer and Telecommunication Engineering (SIJA)",
+                year: "2022 - Present"
+            },
+            language: {
+                title: "Languages",
+                indonesian: "Indonesian",
+                indonesian_level: "Native",
+                english: "English",
+                english_level: "Intermediate"
             }
         }
     }
