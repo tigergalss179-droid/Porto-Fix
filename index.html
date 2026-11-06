@@ -756,12 +756,9 @@
             <!-- Simple 3-Photo Gallery -->
             <div class="simple-gallery">
                 <!-- Photo 1: Cycling -->
-                <div class="gallery-item fade-in" onclick="openPhotoLightbox('https://i.imgur.com/Z89Oaop.png', 'Bersepeda')">
+                <div class="gallery-item fade-in">
                     <div class="gallery-image">
-                        <img src="https://i.imgur.com/Z89Oaop.png" alt="Bersepeda">
-                        <div class="gallery-overlay">
-                            <i class="fas fa-search-plus"></i>
-                        </div>
+                        <img src="https://i.imgur.com/Z89Oaop.png" alt="Bersepeda" loading="lazy">
                     </div>
                     <div class="gallery-caption">
                         <div class="caption-icon">
@@ -775,12 +772,9 @@
                 </div>
 
                 <!-- Photo 2: Gym -->
-                <div class="gallery-item fade-in-delay" onclick="openPhotoLightbox('https://i.imgur.com/dj1q5Jb.jpeg', 'Gym & Workout')">
+                <div class="gallery-item fade-in-delay">
                     <div class="gallery-image">
-                        <img src="https://i.imgur.com/dj1q5Jb.jpeg" alt="Gym & Workout">
-                        <div class="gallery-overlay">
-                            <i class="fas fa-search-plus"></i>
-                        </div>
+                        <img src="https://i.imgur.com/dj1q5Jb.jpeg" alt="Gym & Workout" loading="lazy">
                     </div>
                     <div class="gallery-caption">
                         <div class="caption-icon">
@@ -794,12 +788,9 @@
                 </div>
 
                 <!-- Photo 3: Travel -->
-                <div class="gallery-item fade-in-delay-2" onclick="openPhotoLightbox('https://i.imgur.com/trG5FYE.jpeg', 'Liburan & Traveling')">
+                <div class="gallery-item fade-in-delay-2">
                     <div class="gallery-image">
-                        <img src="https://i.imgur.com/trG5FYE.jpeg" alt="Liburan & Traveling">
-                        <div class="gallery-overlay">
-                            <i class="fas fa-search-plus"></i>
-                        </div>
+                        <img src="https://i.imgur.com/trG5FYE.jpeg" alt="Liburan & Traveling" loading="lazy">
                     </div>
                     <div class="gallery-caption">
                         <div class="caption-icon">
@@ -828,109 +819,225 @@
         <div class="container">
             <div class="page-header" style="text-align: center; margin-bottom: 60px;">
                 <h1 class="fade-in" data-i18n="cv.header.title">Curriculum Vitae</h1>
-                <p class="fade-in-delay" data-i18n="cv.header.subtitle">Profil profesional dan pengalaman saya</p>
+                <p class="fade-in-delay" data-i18n="cv.header.subtitle">Professional profile and competencies</p>
             </div>
             
             <div class="cv-layout">
-                <!-- Left Column -->
+                <!-- Left Sidebar -->
                 <div class="cv-sidebar">
                     <!-- Profile Photo -->
                     <div class="cv-photo fade-in">
-                        <img src="https://i.imgur.com/GE8moGx.jpeg" alt="Muhammad Galih Seto">
+                        <img src="https://i.imgur.com/GE8moGx.jpeg" alt="Muhammad Galih Seto" width="250" height="250">
                     </div>
 
-                    <!-- Contact -->
+                    <!-- Contact Info -->
                     <div class="cv-section fade-in-delay">
-                        <h2><i class="fas fa-envelope"></i> <span data-i18n="cv.contact.title">Kontak</span></h2>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Semarang, Indonesia</span>
+                        <h2 class="cv-section-title">
+                            <i class="fas fa-address-card"></i>
+                            <span data-i18n="cv.contact.title">PERSONAL DETAIL</span>
+                        </h2>
+                        <div class="contact-list">
+                            <div class="contact-item">
+                                <i class="fas fa-phone"></i>
+                                <span>+62 851-6140-0118</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>duragos@gmail.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fab fa-github"></i>
+                                <span>@Gagagulih</span>
+                            </div>
+                            <div class="contact-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Semarang</span>
+                            </div>
                         </div>
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <span>tigergalss179@gmail.com</span>
+                        
+                        <div class="personal-detail">
+                            <p><strong data-i18n="cv.personal.birth_label">Place and Date of Birth</strong></p>
+                            <p data-i18n="cv.personal.birth">Semarang, September 17, 2008</p>
+                            
+                            <p><strong data-i18n="cv.personal.nationality_label">Nationality</strong></p>
+                            <p data-i18n="cv.personal.nationality">Indonesia</p>
+                            
+                            <p><strong data-i18n="cv.personal.status_label">Status</strong></p>
+                            <p data-i18n="cv.personal.status">Student</p>
                         </div>
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <span>085161400118</span>
-                        </div>
-                    </div>
-
-                    <!-- Skills - Networking -->
-                    <div class="cv-section fade-in-delay">
-                        <h2><i class="fas fa-network-wired"></i> <span data-i18n="cv.skills.networking_title">Networking</span></h2>
-                        <ul class="cv-skill-list">
-                            <li data-i18n="cv.skills.networking1">Cisco Packet Tracer</li>
-                            <li data-i18n="cv.skills.networking2">Routing Dasar</li>
-                            <li data-i18n="cv.skills.networking3">Troubleshooting Jaringan</li>
-                            <li data-i18n="cv.skills.networking4">Konfigurasi Dasar Jaringan</li>
-                        </ul>
-                    </div>
-
-                    <!-- Skills - Web Dasar -->
-                    <div class="cv-section fade-in-delay">
-                        <h2><i class="fas fa-code"></i> <span data-i18n="cv.skills.web_title">Web Dasar</span></h2>
-                        <ul class="cv-skill-list">
-                            <li>HTML</li>
-                            <li>CSS</li>
-                            <li data-i18n="cv.skills.web3">JavaScript Dasar</li>
-                        </ul>
-                    </div>
-
-                    <!-- Tools -->
-                    <div class="cv-section fade-in-delay-2">
-                        <h2><i class="fas fa-tools"></i> <span data-i18n="cv.tools.title">Tools</span></h2>
-                        <ul class="cv-skill-list">
-                            <li>Canva</li>
-                            <li>CapCut</li>
-                            <li>Microsoft Office</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <!-- Right Column -->
-                <div class="cv-main">
-                    <!-- Tagline -->
-                    <div class="cv-tagline fade-in">
-                        <h1 data-i18n="cv.personal.name">Muhammad Galih Seto</h1>
-                        <p class="tagline" data-i18n="cv.personal.tagline">Pelajar SIJA | Fokus pada Networking & Infrastruktur IT</p>
-                    </div>
-
-                    <!-- About -->
-                    <div class="cv-section fade-in-delay">
-                        <h2><i class="fas fa-user-circle"></i> <span data-i18n="cv.about.title">Tentang Saya</span></h2>
-                        <p data-i18n="cv.about.description">
-                            Pelajar SMK jurusan SIJA dengan fokus pada bidang jaringan komputer dan infrastruktur IT. 
-                            Memiliki ketertarikan dalam konfigurasi jaringan, simulasi routing menggunakan Cisco Packet Tracer, 
-                            serta pengembangan kemampuan teknis melalui praktik langsung dan pembelajaran mandiri.
-                        </p>
                     </div>
 
                     <!-- Education -->
                     <div class="cv-section fade-in-delay">
-                        <h2><i class="fas fa-graduation-cap"></i> <span data-i18n="cv.education.title">Pendidikan</span></h2>
-                        <div class="cv-timeline">
-                            <div class="timeline-item">
-                                <div class="timeline-marker"></div>
-                                <div class="timeline-content">
-                                    <h3 data-i18n="cv.education.smk">SMK Negeri 7 Semarang</h3>
-                                    <p class="timeline-period" data-i18n="cv.education.smk_period">2024 - Sekarang</p>
-                                    <p class="timeline-desc" data-i18n="cv.education.smk_major">SIJA (Sistem Informatika, Jaringan & Aplikasi)</p>
-                                </div>
+                        <h2 class="cv-section-title">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span data-i18n="cv.education.title">EDUCATION</span>
+                        </h2>
+                        <div class="education-item">
+                            <h3 data-i18n="cv.education.smk">SMK Negeri 7 Semarang</h3>
+                            <p class="edu-major" data-i18n="cv.education.smk_major">Systems, Information Networks, and Applications Major</p>
+                            <p class="edu-period" data-i18n="cv.education.smk_period">2024–Present</p>
+                        </div>
+                    </div>
+
+                    <!-- Languages -->
+                    <div class="cv-section fade-in-delay">
+                        <h2 class="cv-section-title">
+                            <i class="fas fa-language"></i>
+                            <span data-i18n="cv.language.title">LANGUAGES</span>
+                        </h2>
+                        <div class="language-grid">
+                            <div class="language-item">
+                                <div class="lang-circle">10<span>/10</span></div>
+                                <p data-i18n="cv.language.indonesian">Indonesian</p>
                             </div>
-                            <div class="timeline-item">
-                                <div class="timeline-marker"></div>
-                                <div class="timeline-content">
-                                    <h3 data-i18n="cv.education.smp">SMP Negeri 21 Semarang</h3>
-                                    <p class="timeline-period" data-i18n="cv.education.smp_period">2021 - 2024</p>
-                                </div>
+                            <div class="language-item">
+                                <div class="lang-circle">8<span>/10</span></div>
+                                <p data-i18n="cv.language.english">English</p>
                             </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Main Content -->
+                <div class="cv-main">
+                    <!-- Name & Tagline -->
+                    <div class="cv-header fade-in">
+                        <h1 class="cv-name" data-i18n="cv.personal.name">Muhammad Galih Seto</h1>
+                        <div class="cv-tagline-badges">
+                            <span class="badge" data-i18n="cv.personal.badge1">Network Configuration</span>
+                            <span class="badge" data-i18n="cv.personal.badge2">Linux & CyberSec</span>
+                        </div>
+                    </div>
+
+                    <!-- Profile Summary -->
+                    <div class="cv-section fade-in-delay">
+                        <p class="cv-summary" data-i18n="cv.about.description">
+                            Systems, Information Networks, and Applications (SIJA) vocational student focusing on computer networking, system administration, and cybersecurity. Experienced in Cisco, MikroTik, and Linux/Debian network configurations, actively sharpening cybersecurity skills through TryHackMe. Highly curious with a strong habit of hands-on learning and troubleshooting.
+                        </p>
+                    </div>
+
+                    <!-- Experience & Projects -->
+                    <div class="cv-section fade-in-delay">
+                        <h2 class="cv-section-title-main">
+                            <i class="fas fa-briefcase"></i>
+                            <span data-i18n="cv.experience.title">EXPERIENCE & PROJECTS</span>
+                        </h2>
+                        
+                        <div class="experience-item">
+                            <h3 class="exp-title" data-i18n="cv.experience.network.title">Network Configuration</h3>
+                            <h4 class="exp-subtitle" data-i18n="cv.experience.network.subtitle">Cisco, MikroTik & Access Point</h4>
+                            <ul class="exp-list">
+                                <li data-i18n="cv.experience.network.item1">Designing network topologies, IP addressing, and basic routing using Cisco Packet Tracer.</li>
+                                <li data-i18n="cv.experience.network.item2">Configuring MikroTik (DHCP, NAT, WAN-LAN) via WinBox and WISP mode Access Point settings.</li>
+                                <li data-i18n="cv.experience.network.item3">Troubleshooting connectivity issues and analyzing network configurations using terminal commands.</li>
+                            </ul>
+                        </div>
+
+                        <div class="experience-item">
+                            <h3 class="exp-title" data-i18n="cv.experience.linux.title">Linux & CyberSec</h3>
+                            <h4 class="exp-subtitle" data-i18n="cv.experience.linux.subtitle">Debian & TryHackMe</h4>
+                            <ul class="exp-list">
+                                <li data-i18n="cv.experience.linux.item1">Managing files, terminal navigation, and basic network configurations in a Debian Server environment.</li>
+                                <li data-i18n="cv.experience.linux.item2">Learning network security concepts, web vulnerability analysis (such as SQL Injection), and mitigation strategies.</li>
+                                <li data-i18n="cv.experience.linux.item3">Developing problem-solving and system troubleshooting skills through scenario-based simulations on TryHackMe.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Skills -->
+                    <div class="cv-section fade-in-delay">
+                        <h2 class="cv-section-title-main">
+                            <i class="fas fa-tools"></i>
+                            <span data-i18n="cv.skills.title">SKILLS</span>
+                        </h2>
+                        
+                        <div class="skills-list">
+                            <div class="skill-row">
+                                <span class="skill-name" data-i18n="cv.skills.skill1">Computer Networking</span>
+                                <div class="skill-dots">
+                                    <span class="dot filled"></span>
+                                    <span class="dot filled"></span>
+                                    <span class="dot filled"></span>
+                                    <span class="dot filled"></span>
+                                    <span class="dot"></span>
+                                </div>
+                                <span class="skill-level" data-i18n="cv.skills.level1">— Intermediate</span>
+                            </div>
+                            
+                            <div class="skill-row">
+                                <span class="skill-name" data-i18n="cv.skills.skill2">Mikrotik/ AP</span>
+                                <div class="skill-dots">
+                                    <span class="dot filled"></span>
+                                    <span class="dot filled"></span>
+                                    <span class="dot filled"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                </div>
+                                <span class="skill-level" data-i18n="cv.skills.level2">— Basic–Intermediate</span>
+                            </div>
+                            
+                            <div class="skill-row">
+                                <span class="skill-name" data-i18n="cv.skills.skill3">Linux/ Debian</span>
+                                <div class="skill-dots">
+                                    <span class="dot filled"></span>
+                                    <span class="dot filled"></span>
+                                    <span class="dot filled"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                </div>
+                                <span class="skill-level" data-i18n="cv.skills.level3">— Basic–Intermediate</span>
+                            </div>
+                            
+                            <div class="skill-row">
+                                <span class="skill-name" data-i18n="cv.skills.skill4">CyberSecurity</span>
+                                <div class="skill-dots">
+                                    <span class="dot filled"></span>
+                                    <span class="dot filled"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                    <span class="dot"></span>
+                                </div>
+                                <span class="skill-level" data-i18n="cv.skills.level4">— Basic</span>
+                            </div>
+                            
+                            <div class="skill-row">
+                                <span class="skill-name" data-i18n="cv.skills.skill5">Network Troubleshooting</span>
+                                <div class="skill-dots">
+                                    <span class="dot filled"></span>
+                                    <span class="dot filled"></span>
+                                    <span class="dot filled"></span>
+                                    <span class="dot filled"></span>
+                                    <span class="dot"></span>
+                                </div>
+                                <span class="skill-level" data-i18n="cv.skills.level5">— Intermediate</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Other Skills -->
+                    <div class="cv-section fade-in-delay">
+                        <h2 class="cv-section-title-main">
+                            <i class="fas fa-star"></i>
+                            <span data-i18n="cv.other_skills.title">OTHER SKILLS</span>
+                        </h2>
+                        
+                        <div class="other-skills-grid">
+                            <ul class="other-skills-col">
+                                <li data-i18n="cv.other_skills.skill1">Problem Solving</li>
+                                <li data-i18n="cv.other_skills.skill2">Self Learning</li>
+                                <li data-i18n="cv.other_skills.skill3">Adaptability</li>
+                            </ul>
+                            <ul class="other-skills-col">
+                                <li data-i18n="cv.other_skills.skill4">Teamwork</li>
+                                <li data-i18n="cv.other_skills.skill5">Optimistic</li>
+                            </ul>
                         </div>
                     </div>
 
                     <!-- Download Button -->
                     <div class="cv-download fade-in-delay-2">
-                        <button class="btn btn-primary" onclick="printCV()">
+                        <button class="btn btn-primary" onclick="window.print()">
                             <i class="fas fa-download"></i> <span data-i18n="cv.download">Download CV (PDF)</span>
                         </button>
                     </div>
@@ -988,7 +1095,7 @@
             </div>
             <div class="modal-body">
                 <div class="modal-image">
-                    <img src="https://i.imgur.com/9QK7Wqp.png" alt="Cyber Security & Networking">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&q=80" alt="Cyber Security & Networking" loading="lazy">
                     <div class="image-caption">
                         <i class="fas fa-shield-alt"></i> <span data-i18n="modal.focus.subtitle">Keamanan Jaringan & Infrastruktur</span>
                     </div>
@@ -1015,7 +1122,7 @@
             </div>
             <div class="modal-body">
                 <div class="modal-image">
-                    <img src="https://i.imgur.com/5zN8xZm.png" alt="International Career & Travel">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=800&q=80" alt="International Career & Travel" loading="lazy">
                     <div class="image-caption">
                         <i class="fas fa-globe-asia"></i> <span data-i18n="modal.goals.main">Bekerja di Luar Negeri & Traveling Dunia</span>
                     </div>

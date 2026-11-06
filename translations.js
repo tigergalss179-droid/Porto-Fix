@@ -84,6 +84,16 @@ window.translations = {
             },
             strength: {
                 title: "Kelebihan Diri",
+                soft_title: "Soft Skills",
+                soft1: "Mampu beradaptasi dengan cepat",
+                soft2: "Disiplin",
+                soft3: "Konsistensi yang tinggi",
+                soft4: "Tidak mudah tertekan",
+                soft5: "Santai saat menghadapi masalah",
+                hard_title: "Hard Skills",
+                hard1: "Dasar-dasar networking",
+                hard2: "Problem solving teknis",
+                hard3: "Sedikit paham sistem komputer",
                 creative: "Berpikir Kreatif",
                 creative_desc: "Mampu menemukan solusi inovatif terhadap masalah",
                 teamwork: "Kerjasama Tim",
@@ -106,9 +116,13 @@ window.translations = {
         skills: {
             header: {
                 title: "Keahlian Saya",
-                subtitle: "Kemampuan teknis dan soft skills yang saya kuasai"
+                subtitle: "Kemampuan teknis yang saya kuasai"
             },
             technical: {
+                html_desc: "Memahami struktur dasar website dan pembuatan layout sederhana menggunakan HTML.",
+                css_desc: "Styling dan desain website menggunakan CSS untuk tampilan yang menarik.",
+                javascript_desc: "Pemrograman dasar JavaScript untuk interaktivitas website.",
+                editing_desc: "Editing video dan desain grafis menggunakan tools modern.",
                 networking: "Networking",
                 networking_desc: "Memahami dasar jaringan komputer, IP addressing, routing dasar, dan troubleshooting jaringan sederhana.",
                 python: "Python",
@@ -211,54 +225,74 @@ window.translations = {
         cv: {
             header: {
                 title: "Curriculum Vitae",
-                subtitle: "Profil profesional dan pengalaman saya"
+                subtitle: "Profil profesional dan kompetensi"
             },
             personal: {
                 name: "Muhammad Galih Seto",
-                tagline: "Pelajar SIJA | Fokus pada Networking & Infrastruktur IT"
-            },
-            profile: {
-                title: "Profil",
-                desc: "Siswa SMK jurusan Teknik Komputer dan Jaringan Telekomunikasi (SIJA) yang memiliki minat kuat di bidang Cyber Security dan Networking. Aktif mengembangkan kompetensi teknis sebagai persiapan karir profesional di industri IT."
-            },
-            about: {
-                title: "Tentang Saya",
-                description: "Pelajar SMK jurusan SIJA dengan fokus pada bidang jaringan komputer dan infrastruktur IT. Memiliki ketertarikan dalam konfigurasi jaringan, simulasi routing menggunakan Cisco Packet Tracer, serta pengembangan kemampuan teknis melalui praktik langsung dan pembelajaran mandiri."
+                badge1: "Network Configuration",
+                badge2: "Linux & CyberSec",
+                birth_label: "Tempat dan Tanggal Lahir",
+                birth: "Semarang, 17 September 2008",
+                nationality_label: "Kewarganegaraan",
+                nationality: "Indonesia",
+                status_label: "Status",
+                status: "Pelajar"
             },
             contact: {
-                title: "Kontak"
+                title: "PERSONAL DETAIL"
             },
-            skills: {
-                title: "Keahlian Teknis",
-                networking_title: "Networking",
-                networking1: "Cisco Packet Tracer",
-                networking2: "Routing Dasar",
-                networking3: "Troubleshooting Jaringan",
-                networking4: "Konfigurasi Dasar Jaringan",
-                web_title: "Web Development",
-                web1: "HTML",
-                web2: "CSS",
-                web3: "JavaScript Dasar",
-                programming_title: "Programming",
-                programming1: "Python (Dasar)"
-            },
-            tools: {
-                title: "Tools"
+            about: {
+                title: "Profil",
+                description: "Siswa vokasi Systems, Information Networks, and Applications (SIJA) yang fokus pada jaringan komputer, administrasi sistem, dan cybersecurity. Berpengalaman dalam konfigurasi jaringan Cisco, MikroTik, dan Linux/Debian, aktif mengasah keterampilan keamanan siber melalui TryHackMe. Sangat ingin tahu dengan kebiasaan belajar dan troubleshooting secara langsung."
             },
             education: {
-                title: "Pendidikan",
+                title: "PENDIDIKAN",
                 smk: "SMK Negeri 7 Semarang",
-                smk_period: "2024 - Sekarang",
-                smk_major: "SIJA (Sistem Informatika, Jaringan & Aplikasi)",
-                smp: "SMP Negeri 21 Semarang",
-                smp_period: "2021 - 2024"
+                smk_major: "Jurusan Sistem Informatika, Jaringan, dan Aplikasi",
+                smk_period: "2024–Sekarang"
             },
             language: {
-                title: "Bahasa",
-                indonesian: "Bahasa Indonesia",
-                indonesian_level: "Native",
-                english: "Bahasa Inggris",
-                english_level: "Menengah"
+                title: "BAHASA",
+                indonesian: "Indonesia",
+                english: "Inggris"
+            },
+            experience: {
+                title: "PENGALAMAN & PROYEK",
+                network: {
+                    title: "Konfigurasi Jaringan",
+                    subtitle: "Cisco, MikroTik & Access Point",
+                    item1: "Merancang topologi jaringan, IP addressing, dan routing dasar menggunakan Cisco Packet Tracer.",
+                    item2: "Konfigurasi MikroTik (DHCP, NAT, WAN-LAN) via WinBox dan pengaturan Access Point mode WISP.",
+                    item3: "Troubleshooting masalah konektivitas dan menganalisis konfigurasi jaringan menggunakan perintah terminal."
+                },
+                linux: {
+                    title: "Linux & CyberSec",
+                    subtitle: "Debian & TryHackMe",
+                    item1: "Mengelola file, navigasi terminal, dan konfigurasi jaringan dasar di lingkungan Debian Server.",
+                    item2: "Mempelajari konsep keamanan jaringan, analisis kerentanan web (seperti SQL Injection), dan strategi mitigasi.",
+                    item3: "Mengembangkan keterampilan problem-solving dan troubleshooting sistem melalui simulasi berbasis skenario di TryHackMe."
+                }
+            },
+            skills: {
+                title: "KEAHLIAN",
+                skill1: "Computer Networking",
+                level1: "— Menengah",
+                skill2: "Mikrotik/ AP",
+                level2: "— Dasar–Menengah",
+                skill3: "Linux/ Debian",
+                level3: "— Dasar–Menengah",
+                skill4: "CyberSecurity",
+                level4: "— Dasar",
+                skill5: "Network Troubleshooting",
+                level5: "— Menengah"
+            },
+            other_skills: {
+                title: "SOFT SKILLS",
+                skill1: "Problem Solving",
+                skill2: "Self Learning",
+                skill3: "Adaptasi",
+                skill4: "Kerja Tim",
+                skill5: "Optimis"
             },
             download: "Unduh CV (PDF)"
         },
@@ -375,6 +409,16 @@ window.translations = {
             },
             strength: {
                 title: "Personal Strengths",
+                soft_title: "Soft Skills",
+                soft1: "Quick adaptability",
+                soft2: "Disciplined",
+                soft3: "High consistency",
+                soft4: "Resilient under pressure",
+                soft5: "Calm problem-solving approach",
+                hard_title: "Hard Skills",
+                hard1: "Networking fundamentals",
+                hard2: "Technical problem solving",
+                hard3: "Computer systems understanding",
                 creative: "Creative Thinking",
                 creative_desc: "Able to find innovative solutions to problems",
                 teamwork: "Teamwork",
@@ -397,9 +441,13 @@ window.translations = {
         skills: {
             header: {
                 title: "My Skills",
-                subtitle: "Technical and soft skills that I have developed"
+                subtitle: "Technical competencies that I have mastered"
             },
             technical: {
+                html_desc: "Understanding basic website structure and creating simple layouts using HTML.",
+                css_desc: "Styling and designing websites using CSS for attractive visual presentation.",
+                javascript_desc: "Basic JavaScript programming for website interactivity.",
+                editing_desc: "Video editing and graphic design using modern tools.",
                 networking: "Networking",
                 networking_desc: "Understanding fundamental concepts of computer networks, IP addressing, basic routing protocols, and systematic network troubleshooting methodologies.",
                 python: "Python",
@@ -506,50 +554,70 @@ window.translations = {
             },
             personal: {
                 name: "Muhammad Galih Seto",
-                tagline: "SIJA Student | Focus on Networking & IT Infrastructure"
-            },
-            profile: {
-                title: "Profile",
-                desc: "Vocational high school student majoring in Network Computer and Telecommunication Engineering (SIJA) with a strong interest in Cyber Security and Networking. Actively developing technical competencies to prepare for a professional career in the IT industry."
-            },
-            about: {
-                title: "About Me",
-                description: "Vocational high school student majoring in SIJA with a focus on computer networking and IT infrastructure. Interested in network configuration, routing simulation using Cisco Packet Tracer, and technical skill development through hands-on practice and self-directed learning."
+                badge1: "Network Configuration",
+                badge2: "Linux & CyberSec",
+                birth_label: "Place and Date of Birth",
+                birth: "Semarang, September 17, 2008",
+                nationality_label: "Nationality",
+                nationality: "Indonesia",
+                status_label: "Status",
+                status: "Student"
             },
             contact: {
-                title: "Contact Information"
+                title: "PERSONAL DETAIL"
             },
-            skills: {
-                title: "Technical Skills",
-                networking_title: "Networking",
-                networking1: "Cisco Packet Tracer",
-                networking2: "Basic Routing Protocols",
-                networking3: "Network Troubleshooting",
-                networking4: "Fundamental Network Configuration",
-                web_title: "Web Development",
-                web1: "HTML",
-                web2: "CSS",
-                web3: "Basic JavaScript",
-                programming_title: "Programming",
-                programming1: "Python (Basic)"
-            },
-            tools: {
-                title: "Tools & Software"
+            about: {
+                title: "Profile",
+                description: "Systems, Information Networks, and Applications (SIJA) vocational student focusing on computer networking, system administration, and cybersecurity. Experienced in Cisco, MikroTik, and Linux/Debian network configurations, actively sharpening cybersecurity skills through TryHackMe. Highly curious with a strong habit of hands-on learning and troubleshooting."
             },
             education: {
-                title: "Education",
+                title: "EDUCATION",
                 smk: "SMK Negeri 7 Semarang",
-                smk_period: "2024 - Present",
-                smk_major: "SIJA (Information Systems, Networking & Applications)",
-                smp: "SMP Negeri 21 Semarang",
-                smp_period: "2021 - 2024"
+                smk_major: "Systems, Information Networks, and Applications Major",
+                smk_period: "2024–Present"
             },
             language: {
-                title: "Languages",
+                title: "LANGUAGES",
                 indonesian: "Indonesian",
-                indonesian_level: "Native",
-                english: "English",
-                english_level: "Intermediate"
+                english: "English"
+            },
+            experience: {
+                title: "EXPERIENCE & PROJECTS",
+                network: {
+                    title: "Network Configuration",
+                    subtitle: "Cisco, MikroTik & Access Point",
+                    item1: "Designing network topologies, IP addressing, and basic routing using Cisco Packet Tracer.",
+                    item2: "Configuring MikroTik (DHCP, NAT, WAN-LAN) via WinBox and WISP mode Access Point settings.",
+                    item3: "Troubleshooting connectivity issues and analyzing network configurations using terminal commands."
+                },
+                linux: {
+                    title: "Linux & CyberSec",
+                    subtitle: "Debian & TryHackMe",
+                    item1: "Managing files, terminal navigation, and basic network configurations in a Debian Server environment.",
+                    item2: "Learning network security concepts, web vulnerability analysis (such as SQL Injection), and mitigation strategies.",
+                    item3: "Developing problem-solving and system troubleshooting skills through scenario-based simulations on TryHackMe."
+                }
+            },
+            skills: {
+                title: "SKILLS",
+                skill1: "Computer Networking",
+                level1: "— Intermediate",
+                skill2: "Mikrotik/ AP",
+                level2: "— Basic–Intermediate",
+                skill3: "Linux/ Debian",
+                level3: "— Basic–Intermediate",
+                skill4: "CyberSecurity",
+                level4: "— Basic",
+                skill5: "Network Troubleshooting",
+                level5: "— Intermediate"
+            },
+            other_skills: {
+                title: "OTHER SKILLS",
+                skill1: "Problem Solving",
+                skill2: "Self Learning",
+                skill3: "Adaptability",
+                skill4: "Teamwork",
+                skill5: "Optimistic"
             },
             download: "Download CV (PDF)"
         },
