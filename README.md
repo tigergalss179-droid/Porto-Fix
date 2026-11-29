@@ -201,7 +201,7 @@ Update URLs in `index.html`:
 
 **Muhammad Galih Seto**
 
-📧 duragos@gmail.com  
+📧 GalihSeto's@gmail.com  
 📱 +62 851-6140-0118  
 🐙 @Gagagulih  
 📍 Semarang, Indonesia

@@ -324,7 +324,7 @@ Cmd + Shift + R (Mac)
 ## 📞 Contact & Support
 
 **Developer**: Muhammad Galih Seto  
-**Email**: duragos@gmail.com  
+**Email**: GalihSeto's@gmail.com  
 **Phone**: +62 851-6140-0118  
 **GitHub**: @Gagagulih  
 **Location**: Semarang, Indonesia
