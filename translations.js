@@ -16,7 +16,7 @@ window.translations = {
         home: {
             hero: {
                 name: "Muhammad Galih Seto",
-                tagline: "Interested in CyberSec and Networking",
+                tagline: "Network Administrator Trainee | Networking & Dasar Keamanan Siber",
                 description: "Berfokus mengembangkan kemampuan di bidang network engineering sebagai persiapan menghadapi dunia kerja di industri IT.",
                 btn_portfolio: "Lihat Portfolio",
                 btn_cv: "Download CV"
@@ -29,8 +29,8 @@ window.translations = {
                 },
                 focus: {
                     title: "Fokus",
-                    text: "Cyber Security",
-                    sub: "& Networking"
+                    text: "Network Engineering",
+                    sub: "& Basic Cyber Security"
                 },
                 goals: {
                     title: "Cita-cita",
@@ -47,13 +47,9 @@ window.translations = {
                 title: "Tentang Saya",
                 subtitle: "Mengenal lebih dekat Muhammad Galih Seto"
             },
-            family: {
-                title: "Riwayat Keluarga",
-                child: "Anak ke 2 dari 3 bersaudara",
-                father: "Ayah:",
-                father_job: "Swasta (sekarang Driver Ojol)",
-                mother: "Ibu:",
-                mother_job: "Perawat di RS St. Elisabeth Semarang"
+            professional: {
+                title: "Info Profesional",
+                text: "Saya adalah siswa SMK jurusan SIJA (Sistem Informatika, Jaringan & Aplikasi) yang berfokus pada network engineering. Saya memiliki pengalaman hands-on dalam konfigurasi jaringan menggunakan Cisco Packet Tracer, MikroTik, dan Access Point, serta administrasi sistem Linux/Debian. Saya aktif mengasah kemampuan dasar cybersecurity melalui platform TryHackMe dan terus mengembangkan kemampuan troubleshooting jaringan."
             },
             education: {
                 title: "Riwayat Pendidikan",
@@ -73,9 +69,9 @@ window.translations = {
             },
             interest: {
                 title: "Minat",
-                cyber: "Menguasai keamanan cyber networking",
-                network: "Mengatur/konfigurasi networking",
-                coding: "Paham beberapa bahasa coding (Python)"
+                item1: "Mempelajari konfigurasi routing protocol (OSPF, EIGRP, BGP)",
+                item2: "Membangun dan mengelola infrastruktur jaringan skala enterprise",
+                item3: "Mendalami network security dan best practices keamanan jaringan"
             },
             dream: {
                 title: "Cita-cita",
@@ -151,7 +147,7 @@ window.translations = {
                 learning_title: "Terus Belajar",
                 learning_desc: "Saya selalu berusaha meningkatkan kemampuan saya melalui praktik dan pembelajaran berkelanjutan",
                 focus_title: "Fokus Pengembangan",
-                focus_desc: "Saat ini fokus mengembangkan keahlian di bidang Cyber Security dan Networking"
+                focus_desc: "Saat ini fokus mengembangkan keahlian di bidang Network Engineering dengan pemahaman dasar Cyber Security sebagai fondasi pengetahuan keamanan jaringan"
             }
         },
         
@@ -170,19 +166,34 @@ window.translations = {
             project: {
                 website: {
                     title: "Website Kelompok",
-                    desc: "Tugas jurusan membuat website secara berkelompok, temanya journal game dan reviewnya. Website ini menampilkan berbagai review dan informasi tentang game.",
+                    role: "Role:",
+                    role_text: "UI/UX Designer & Front-End Developer",
+                    tools: "Tools:",
+                    tools_text: "HTML, CSS, JavaScript, AI Tools",
+                    result: "Result:",
+                    result_text: "Tugas jurusan membuat website secara berkelompok dengan tema journal game dan reviewnya. Website ini menampilkan berbagai review dan informasi tentang game dengan desain modern dan responsif.",
                     cta: "Lihat Detail",
                     button: "Lihat Website"
                 },
                 cisco: {
                     title: "Cisco Learning",
-                    desc: "Kumpulan berkas praktikum, latihan simulasi topologi jaringan, serta tugas konfigurasi Cisco Packet Tracer. Dokumentasi lengkap pembelajaran networking dan routing dasar.",
+                    role: "Role:",
+                    role_text: "Network Engineer Trainee",
+                    tools: "Tools:",
+                    tools_text: "Cisco Packet Tracer, OSPF, VLAN, ACL",
+                    result: "Result:",
+                    result_text: "Kumpulan berkas praktikum dan latihan simulasi topologi jaringan menggunakan Cisco Packet Tracer. Dokumentasi lengkap pembelajaran routing protocol (OSPF, EIGRP), VLAN configuration, Access Control List (ACL), dan troubleshooting konektivitas jaringan.",
                     cta: "Lihat Berkas",
                     button: "Buka Google Drive"
                 },
                 networking: {
                     title: "Networking Learning",
-                    desc: "Kumpulan dokumen praktikum, simulasi topologi jaringan, serta catatan pembelajaran konfigurasi dan troubleshooting infrastruktur jaringan.",
+                    role: "Role:",
+                    role_text: "Junior Network Administrator",
+                    tools: "Tools:",
+                    tools_text: "MikroTik, Debian Linux, CLI Terminal",
+                    result: "Result:",
+                    result_text: "Kumpulan dokumen praktikum konfigurasi infrastruktur jaringan menggunakan MikroTik (DHCP, NAT, Routing), Access Point (mode WISP), dan administrasi Linux/Debian. Catatan pembelajaran sistematis tentang IP addressing, subnetting, dan network troubleshooting.",
                     cta: "Lihat Dokumen",
                     button: "Buka Google Drive"
                 }
@@ -307,9 +318,9 @@ window.translations = {
             },
             focus: {
                 title: "Fokus Keahlian",
-                main: "Cyber Security & Networking",
-                subtitle: "Keamanan Jaringan & Infrastruktur",
-                description: "Saya fokus pada bidang keamanan jaringan dan pengelolaan infrastruktur IT."
+                main: "Network Engineering & Basic Cyber Security",
+                subtitle: "Jaringan & Infrastruktur IT",
+                description: "Saya fokus pada bidang network engineering dan pengelolaan infrastruktur IT, didukung dengan pemahaman dasar keamanan siber (basic cybersecurity)."
             },
             goals: {
                 title: "Cita-cita",
@@ -341,7 +352,7 @@ window.translations = {
         home: {
             hero: {
                 name: "Muhammad Galih Seto",
-                tagline: "Interested in CyberSec and Networking",
+                tagline: "Network Administrator Trainee | Networking & Basic Cybersecurity",
                 description: "Focused on developing network engineering skills as preparation for a career in the IT industry.",
                 btn_portfolio: "View Portfolio",
                 btn_cv: "Download CV"
@@ -354,8 +365,8 @@ window.translations = {
                 },
                 focus: {
                     title: "Focus",
-                    text: "Cyber Security",
-                    sub: "& Networking"
+                    text: "Network Engineering",
+                    sub: "& Basic Cybersecurity"
                 },
                 goals: {
                     title: "Goals",
@@ -372,13 +383,9 @@ window.translations = {
                 title: "About Me",
                 subtitle: "Get to know Muhammad Galih Seto better"
             },
-            family: {
-                title: "Family Background",
-                child: "Second child of three siblings",
-                father: "Father:",
-                father_job: "Private sector (currently Online Driver)",
-                mother: "Mother:",
-                mother_job: "Nurse at St. Elisabeth Hospital Semarang"
+            professional: {
+                title: "Professional Info",
+                text: "I am a vocational high school student majoring in SIJA (Information Systems, Networking & Applications) with a focus on network engineering. I have hands-on experience in network configuration using Cisco Packet Tracer, MikroTik, and Access Points, as well as Linux/Debian system administration. I actively develop basic cybersecurity skills through the TryHackMe platform and continuously improve my network troubleshooting abilities."
             },
             education: {
                 title: "Educational Background",
@@ -398,9 +405,9 @@ window.translations = {
             },
             interest: {
                 title: "Interests",
-                cyber: "Mastering cyber networking security",
-                network: "Network configuration and management",
-                coding: "Understanding programming languages (Python)"
+                item1: "Learning routing protocol configuration (OSPF, EIGRP, BGP)",
+                item2: "Building and managing enterprise-scale network infrastructure",
+                item3: "Deepening network security and security best practices"
             },
             dream: {
                 title: "Aspirations",
@@ -476,7 +483,7 @@ window.translations = {
                 learning_title: "Continuous Learning",
                 learning_desc: "I am committed to continuously enhancing my competencies through consistent practice and ongoing professional development",
                 focus_title: "Development Focus",
-                focus_desc: "Currently specializing in developing expertise in Cyber Security and Network Engineering"
+                focus_desc: "Currently specializing in developing expertise in Network Engineering with basic Cyber Security fundamentals as a foundation for network security knowledge"
             }
         },
         
@@ -495,19 +502,34 @@ window.translations = {
             project: {
                 website: {
                     title: "Group Website",
-                    desc: "An academic group project to develop a website focusing on game journals and reviews. This website features comprehensive game reviews and related information.",
+                    role: "Role:",
+                    role_text: "UI/UX Designer & Front-End Developer",
+                    tools: "Tools:",
+                    tools_text: "HTML, CSS, JavaScript, AI Tools",
+                    result: "Result:",
+                    result_text: "An academic group project to develop a website focusing on game journals and reviews. This website features comprehensive game reviews and information with modern and responsive design.",
                     cta: "View Details",
                     button: "Visit Website"
                 },
                 cisco: {
                     title: "Cisco Learning",
-                    desc: "A comprehensive collection of laboratory practicum files, network topology simulation exercises, and Cisco Packet Tracer configuration assignments. Complete documentation of fundamental networking and routing concepts.",
+                    role: "Role:",
+                    role_text: "Network Engineer Trainee",
+                    tools: "Tools:",
+                    tools_text: "Cisco Packet Tracer, OSPF, VLAN, ACL",
+                    result: "Result:",
+                    result_text: "A collection of practicum files and network topology simulation exercises using Cisco Packet Tracer. Complete documentation of routing protocol learning (OSPF, EIGRP), VLAN configuration, Access Control List (ACL), and network connectivity troubleshooting.",
                     cta: "View Files",
                     button: "Open Google Drive"
                 },
                 networking: {
                     title: "Networking Learning",
-                    desc: "A curated collection of practicum documents, network topology simulations, and comprehensive study notes covering network infrastructure configuration and troubleshooting methodologies.",
+                    role: "Role:",
+                    role_text: "Junior Network Administrator",
+                    tools: "Tools:",
+                    tools_text: "MikroTik, Debian Linux, CLI Terminal",
+                    result: "Result:",
+                    result_text: "A collection of practicum documents on network infrastructure configuration using MikroTik (DHCP, NAT, Routing), Access Points (WISP mode), and Linux/Debian administration. Systematic learning notes on IP addressing, subnetting, and network troubleshooting.",
                     cta: "View Documents",
                     button: "Open Google Drive"
                 }
@@ -632,9 +654,9 @@ window.translations = {
             },
             focus: {
                 title: "Focus Area",
-                main: "Cyber Security & Networking",
-                subtitle: "Network Security & Infrastructure",
-                description: "I focus on network security and IT infrastructure management."
+                main: "Network Engineering & Basic Cybersecurity",
+                subtitle: "Networking & IT Infrastructure",
+                description: "I focus on network engineering and IT infrastructure management, supported by basic cybersecurity fundamentals."
             },
             goals: {
                 title: "Aspirations",

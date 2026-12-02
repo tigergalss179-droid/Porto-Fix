@@ -339,17 +339,15 @@
             </div>
             
             <div class="about-grid">
-                <!-- Riwayat Keluarga -->
-                <div class="about-card fade-in">
+                <!-- Professional Info (NEW - Full Width) -->
+                <div class="about-card fade-in full-width">
                     <div class="card-icon">
-                        <i class="fas fa-users"></i>
+                        <i class="fas fa-briefcase"></i>
                     </div>
-                    <h2 data-i18n="about.family.title">Riwayat Keluarga</h2>
-                    <p data-i18n="about.family.child">Anak ke 2 dari 3 bersaudara</p>
-                    <ul class="info-list">
-                        <li><strong data-i18n="about.family.father">Ayah:</strong> <span data-i18n="about.family.father_job">Swasta (sekarang Driver Ojol)</span></li>
-                        <li><strong data-i18n="about.family.mother">Ibu:</strong> <span data-i18n="about.family.mother_job">Perawat di RS St. Elisabeth Semarang</span></li>
-                    </ul>
+                    <h2 data-i18n="about.professional.title">Professional Info</h2>
+                    <p class="professional-desc" data-i18n="about.professional.text">
+                        I am a final-year vocational high school student majoring in Information Systems, Networking, and Applications (SIJA) at SMK Negeri 7 Semarang with a primary focus on computer networking and IT infrastructure. I have hands-on experience configuring routers, switches, and wireless access points using Cisco Packet Tracer, MikroTik, and Debian Linux servers. In addition, I possess basic cybersecurity knowledge—such as fundamental network security and vulnerability awareness—practiced through labs on TryHackMe. My goal is to contribute as a Network Administrator Trainee while continuously growing in an international IT environment.
+                    </p>
                 </div>
 
                 <!-- Riwayat Pendidikan -->
@@ -424,9 +422,9 @@
                     </div>
                     <h2 data-i18n="about.interest.title">Minat</h2>
                     <ul class="interest-list">
-                        <li><i class="fas fa-check"></i> <span data-i18n="about.interest.cyber">Menguasai keamanan cyber networking</span></li>
-                        <li><i class="fas fa-check"></i> <span data-i18n="about.interest.network">Mengatur/konfigurasi networking</span></li>
-                        <li><i class="fas fa-check"></i> <span data-i18n="about.interest.coding">Paham beberapa bahasa coding (Python)</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="about.interest.item1">Mempelajari konfigurasi routing protocol (OSPF, EIGRP, BGP)</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="about.interest.item2">Membangun dan mengelola infrastruktur jaringan skala enterprise</span></li>
+                        <li><i class="fas fa-check"></i> <span data-i18n="about.interest.item3">Mendalami network security dan best practices keamanan jaringan</span></li>
                     </ul>
                 </div>
 
@@ -644,11 +642,11 @@
                                 <i class="fas fa-code"></i> <span data-i18n="portfolio.category.web_dev">Web Development</span>
                             </span>
                         </div>
-                        <p class="portfolio-description" data-i18n="portfolio.project.website.desc">
-                            Tugas jurusan membuat website secara berkelompok, temanya journal game 
-                            dan reviewnya. Website ini menampilkan berbagai review dan informasi 
-                            tentang game.
-                        </p>
+                        <div class="portfolio-details">
+                            <p><strong data-i18n="portfolio.project.website.role">Role:</strong> <span data-i18n="portfolio.project.website.role_text">UI/UX Designer & Front-End Developer</span></p>
+                            <p><strong data-i18n="portfolio.project.website.tools">Tools:</strong> <span data-i18n="portfolio.project.website.tools_text">HTML, CSS, JavaScript, AI Tools</span></p>
+                            <p><strong data-i18n="portfolio.project.website.result">Result:</strong> <span data-i18n="portfolio.project.website.result_text">Tugas jurusan membuat website secara berkelompok dengan tema journal game dan reviewnya. Website ini menampilkan berbagai review dan informasi tentang game dengan desain modern dan responsif.</span></p>
+                        </div>
                         <div class="portfolio-tags">
                             <span class="tag">HTML</span>
                             <span class="tag">CSS</span>
@@ -681,10 +679,11 @@
                                 <i class="fas fa-network-wired"></i> <span data-i18n="portfolio.category.networking">Networking</span>
                             </span>
                         </div>
-                        <p class="portfolio-description" data-i18n="portfolio.project.cisco.desc">
-                            Kumpulan berkas praktikum, latihan simulasi topologi jaringan, serta tugas konfigurasi 
-                            Cisco Packet Tracer. Dokumentasi lengkap pembelajaran networking dan routing dasar.
-                        </p>
+                        <div class="portfolio-details">
+                            <p><strong data-i18n="portfolio.project.cisco.role">Role:</strong> <span data-i18n="portfolio.project.cisco.role_text">Network Engineer Trainee</span></p>
+                            <p><strong data-i18n="portfolio.project.cisco.tools">Tools:</strong> <span data-i18n="portfolio.project.cisco.tools_text">Cisco Packet Tracer, OSPF, VLAN, ACL</span></p>
+                            <p><strong data-i18n="portfolio.project.cisco.result">Result:</strong> <span data-i18n="portfolio.project.cisco.result_text">Kumpulan berkas praktikum dan latihan simulasi topologi jaringan menggunakan Cisco Packet Tracer. Dokumentasi lengkap pembelajaran routing protocol (OSPF, EIGRP), VLAN configuration, Access Control List (ACL), dan troubleshooting konektivitas jaringan.</span></p>
+                        </div>
                         <div class="portfolio-tags">
                             <span class="tag">Cisco Packet Tracer</span>
                             <span class="tag" data-i18n="portfolio.tag.networking">Networking</span>
@@ -716,10 +715,11 @@
                                 <i class="fas fa-network-wired"></i> <span data-i18n="portfolio.category.networking">Networking</span>
                             </span>
                         </div>
-                        <p class="portfolio-description" data-i18n="portfolio.project.networking.desc">
-                            Kumpulan dokumen praktikum, simulasi topologi jaringan, serta catatan pembelajaran 
-                            konfigurasi dan troubleshooting infrastruktur jaringan.
-                        </p>
+                        <div class="portfolio-details">
+                            <p><strong data-i18n="portfolio.project.networking.role">Role:</strong> <span data-i18n="portfolio.project.networking.role_text">Junior Network Administrator</span></p>
+                            <p><strong data-i18n="portfolio.project.networking.tools">Tools:</strong> <span data-i18n="portfolio.project.networking.tools_text">MikroTik, Debian Linux, CLI Terminal</span></p>
+                            <p><strong data-i18n="portfolio.project.networking.result">Result:</strong> <span data-i18n="portfolio.project.networking.result_text">Kumpulan dokumen praktikum konfigurasi infrastruktur jaringan menggunakan MikroTik (DHCP, NAT, Routing), Access Point (mode WISP), dan administrasi Linux/Debian. Catatan pembelajaran sistematis tentang IP addressing, subnetting, dan network troubleshooting.</span></p>
+                        </div>
                         <div class="portfolio-tags">
                             <span class="tag">Cisco Packet Tracer</span>
                             <span class="tag" data-i18n="portfolio.tag.networking">Networking</span>

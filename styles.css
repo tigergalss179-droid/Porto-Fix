@@ -1583,6 +1583,28 @@ body::before {
     font-size: 1.05rem;
 }
 
+.portfolio-details {
+    color: var(--text-light);
+    margin-bottom: 1.8rem;
+    line-height: 1.8;
+}
+
+.portfolio-details p {
+    margin-bottom: 1rem;
+    font-size: 0.95rem;
+}
+
+.portfolio-details p:last-child {
+    margin-bottom: 0;
+}
+
+.portfolio-details strong {
+    color: var(--gradient-start);
+    font-weight: 700;
+    display: inline-block;
+    min-width: 60px;
+}
+
 .portfolio-tags {
     display: flex;
     flex-wrap: wrap;

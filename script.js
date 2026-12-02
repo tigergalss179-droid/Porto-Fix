@@ -1,5 +1,5 @@
 // ===== GLOBAL VARIABLES =====
-let currentLanguage = localStorage.getItem('language') || 'id';
+let currentLanguage = localStorage.getItem('language') || 'en';
 let isDarkMode = localStorage.getItem('theme') === 'dark';
 
 // ===== TRANSLATIONS OBJECT (Fallback jika translations.js gagal load) =====
