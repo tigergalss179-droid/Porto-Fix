@@ -16,7 +16,7 @@ window.translations = {
         home: {
             hero: {
                 name: "Muhammad Galih Seto",
-                tagline: "Network Administrator Trainee | Networking & Dasar Keamanan Siber",
+                tagline: "Network Administrator Trainee | Network Engineering & Dasar Keamanan Siber",
                 description: "Berfokus mengembangkan kemampuan di bidang network engineering sebagai persiapan menghadapi dunia kerja di industri IT.",
                 btn_portfolio: "Lihat Portfolio",
                 btn_cv: "Download CV"
@@ -352,7 +352,7 @@ window.translations = {
         home: {
             hero: {
                 name: "Muhammad Galih Seto",
-                tagline: "Network Administrator Trainee | Networking & Basic Cybersecurity",
+                tagline: "Network Administrator Trainee | Network Engineering & Basic Cybersecurity",
                 description: "Focused on developing network engineering skills as preparation for a career in the IT industry.",
                 btn_portfolio: "View Portfolio",
                 btn_cv: "Download CV"
